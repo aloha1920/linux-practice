@@ -15,10 +15,12 @@
 | Lab 02 | Docker containers | Efa voalaza fa vita |
 | Lab 04 | Docker practice | Efa voalaza fa vita |
 | Lab 05 | Volumes & Data Persistence | Vita sy voasedra |
+| Lab 06 | Docker Networks | Vita sy voasedra |
 
 ### Antontan-taratasy
 
 - [Docker Lab 05 — Volumes & Data Persistence](lab-05-volumes-persistence.md)
+- [Docker Lab 05 – Volumes & Data Persistence](lab-05-volumes-persistence.md)
 
 ## Mbola hatao
 

@@ -1,16 +1,35 @@
 # Docker
 
-**Practiced / Nampiharina (reported):**
-- Installed and used Docker Desktop.
-- Connected Docker with Ubuntu WSL.
-- Used Docker Engine and Docker contexts.
-- Explored how Docker and Minikube work together.
+## Nampiharina / Efa natao
 
-**Still to practice / Mbola hatao:**
-- Dockerfile and image builds
-- Container lifecycle and logs
+- Nametraka sy nampiasa Docker Desktop.
+- Nampifandray Docker tamin'ny Ubuntu WSL.
+- Nampiasa Docker Engine sy Docker contexts.
+- Nandinika ny fifandraisan'ny Docker sy Minikube.
+
+## Fanazaran-tena voamarina
+
+| Lab | Lohahevitra | Sata |
+|---|---|---|
+| Lab 01 | Docker fundamentals | Efa voalaza fa vita |
+| Lab 02 | Docker containers | Efa voalaza fa vita |
+| Lab 04 | Docker practice | Efa voalaza fa vita |
+| Lab 05 | Volumes & Data Persistence | Vita sy voasedra |
+
+### Antontan-taratasy
+
+- [Docker Lab 05 — Volumes & Data Persistence](lab-05-volumes-persistence.md)
+
+## Mbola hatao
+
+- Dockerfile sy image builds
+- Container lifecycle sy logs
 - Docker Compose
-- Networks and volumes
-- Image tagging, registries and cleanup
+- Docker networks
+- Image tagging, registries ary cleanup
 
-No Dockerfile or Compose application is claimed as completed in this repository yet. Add the actual files and test commands after performing the exercises.
+## Fanamarihana
+
+Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Tsy tao amin'ny Docker Desktop an'ny solosaina.
+
+Ny Docker named volume dia mitahiry angona na dia esorina aza ny container mampiasa azy.

@@ -20,7 +20,7 @@
 ### Antontan-taratasy
 
 - [Docker Lab 05 — Volumes & Data Persistence](lab-05-volumes-persistence.md)
-- [Docker Lab 05 – Volumes & Data Persistence](lab-05-volumes-persistence.md)
+- [Docker Lab 06 – Volumes & Data Persistence](lab-05-volumes-persistence.md)
 
 ## Mbola hatao
 

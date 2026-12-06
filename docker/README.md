@@ -18,6 +18,7 @@
 | Lab 06 | Docker Networks | Vita sy voasedra |
 | Lab 07 | Docker Compose | Vita sy voasedra |
 | Lab 08 | Dockerfile & Image Building | Vita sy voasedra |
+| Lab 09 | Image Tagging & Docker Hub | Vita sy voasedra |
 
 ### Antontan-taratasy
 
@@ -25,15 +26,16 @@
 - [Docker Lab 06 — Docker Networks](lab-06-docker-networks.md)
 - [Docker Lab 07 — Docker Compose](lab-07-docker-compose.md)
 - [Docker Lab 08 — Dockerfile & Image Building](lab-08-dockerfile-image-building.md)
+- [Docker Lab 09 — Image Tagging & Docker Hub](lab-09-image-tagging-docker-hub.md)
 
 ## Mbola hatao
 
-- Image tagging sy registries
-- Docker image cleanup sy container cleanup
+- Docker image cleanup sy container cleanup (advanced)
 - Dockerfile best practices
+- Docker Hub: image versioning sy tags fanampiny
 
 ## Fanamarihana
 
-Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Ny Lab 06, Lab 07 ary Lab 08 kosa dia natao tao amin'ny Linux environment misy Docker Engine.
+Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Ny Lab 06, Lab 07, Lab 08 ary Lab 09 kosa dia natao tao amin'ny Linux environment misy Docker Engine.
 
 Ny Docker named volume dia mitahiry angona na dia esorina aza ny container mampiasa azy.

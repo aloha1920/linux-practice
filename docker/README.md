@@ -22,6 +22,7 @@
 | Lab 10 | Image Cleanup & Container Cleanup | Vita sy voasedra |
 | Lab 11 | Dockerfile Best Practices | Vita sy voasedra |
 | Lab 12 | Docker Hub: Advanced Image Management | Vita sy voasedra |
+| Lab 13 | Docker Compose Advanced | Vita sy voasedra |
 
 ### Antontan-taratasy
 
@@ -33,13 +34,20 @@
 - [Docker Lab 10 — Image Cleanup & Container Cleanup](lab-10-image-container-cleanup.md)
 - [Docker Lab 11 — Dockerfile Best Practices](lab-11-dockerfile-best-practices.md)
 - [Docker Lab 12 — Docker Hub: Advanced Image Management](lab-12-docker-hub-advanced-image-management.md)
+- [Docker Lab 13 — Docker Compose Advanced](lab-13-docker-compose-advanced.md)
 
 ## Mbola hatao
 
-- Docker Hub: image versioning sy tags fanampiny
+- Docker Compose: mampifandray mivantana ny Flask API amin'ny PostgreSQL
+- Docker Security & Secrets
+- Docker Health Checks & Logging
+- Docker Resource Limits
+- Docker Build Optimization & Multi-stage Builds
+- Docker in CI/CD Pipeline
+- Docker Production Deployment
 
 ## Fanamarihana
 
-Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Ny Lab 06, Lab 07, Lab 08, Lab 09, Lab 10, Lab 11 ary Lab 12 kosa dia natao tao amin'ny Linux environment misy Docker Engine.
+Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Ny Lab 06 hatramin'ny Lab 13 kosa dia natao tao amin'ny Linux environment misy Docker Engine.
 
 Ny Docker named volume dia mitahiry angona na dia esorina aza ny container mampiasa azy.

@@ -25,6 +25,7 @@
 | Lab 13 | Docker Compose Advanced | Vita sy voasedra |
 | Lab 14 | Full Stack Application | Vita sy voasedra |
 | Lab 15 | Docker Security & Secrets | Vita sy voasedra |
+| Lab 16 | Health Checks & Logging | Vita sy voasedra; log rotation settings inspected, full 10 MB rotation event not stress-tested |
 
 ### Antontan-taratasy
 
@@ -39,10 +40,12 @@
 - [Docker Lab 13 — Docker Compose Advanced](lab-13-docker-compose-advanced.md)
 - [Docker Lab 14 — Full Stack Application](lab-14-full-stack-application.md)
 - [Docker Lab 15 — Docker Security & Secrets](lab-15-docker-security-secrets.md)
+- [Docker Lab 16 — Health Checks & Logging](lab-16-health-checks-logging.md)
+- [Lab 16 Application and Compose Files](lab-16-health-checks-logging/)
 
 ## Mbola hatao
 
-- Docker Health Checks & Logging
+- Docker log rotation stress testing (generate enough logs to observe actual rotation)
 - Docker Resource Limits
 - Docker Build Optimization & Multi-stage Builds
 - Docker in CI/CD Pipeline
@@ -50,6 +53,8 @@
 
 ## Fanamarihana
 
-Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Ny Lab 06 hatramin'ny Lab 15 kosa dia natao tao amin'ny Linux environment misy Docker Engine.
+Tao amin'ny Killercoda Docker Playground no nanaovana sy nanamarinana ny Lab 05. Ny Lab 06 hatramin'ny Lab 16 kosa dia natao tao amin'ny Linux environment misy Docker Engine.
 
 Ny Docker named volume dia mitahiry angona na dia esorina aza ny container mampiasa azy.
+
+Ny Lab 16 dia nampiasa Windows miaraka amin'ny Ubuntu WSL2, Docker Desktop 4.98.0, Docker Engine 29.9.2, Python 3.12 ary Flask 3.1.1. Ny log rotation configuration dia nampiasa max-size=10m sy max-file=3 ary nojerena, fa mbola tsy natao stress test ny rotation event manontolo.

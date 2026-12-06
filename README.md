@@ -72,3 +72,11 @@ Detailed checklist: [roadmap.md](roadmap.md).
 
 ---
 **Goal / Tanjona:** Build practical foundations toward a Cloud DevOps and Cybersecurity engineering role, while documenting progress honestly.
+
+
+## Docker Lab 16 — Health Checks & Logging
+
+The lab covers Docker HEALTHCHECK, healthy and unhealthy states, failure simulation, container recovery, Docker logs, log rotation, and Docker Compose integration.
+
+- [Lab 16 Documentation](docker/lab-16-health-checks-logging.md)
+- [Lab 16 Application and Compose Files](docker/lab-16-health-checks-logging/)

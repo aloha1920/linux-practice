@@ -1,0 +1,19 @@
+services:
+  app:
+    build: ./app
+    image: lab16-healthcheck:v1
+    container_name: lab16-compose-app
+    ports:
+      - "8083:5000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      start_period: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -93,3 +93,10 @@ This lab covers Docker named volumes, bind mounts, data persistence, volume back
 This lab covers custom bridge networks, container-to-container communication, Docker DNS, HTTP communication, Docker Compose networking, and network isolation.
 
 - [Lab 18 Documentation](docker/lab-18-docker-networking.md)
+
+## Docker Lab 19 — Dockerfile & Build Images
+
+This lab covers creating custom Docker images using Dockerfiles, building images, running containers, and testing an Nginx web application.
+
+- [Lab 19 Documentation](docker/lab-19-dockerfile-build-images.md)
+- [Dockerfile and HTML files](docker/lab-19-dockerfile-build-images/)

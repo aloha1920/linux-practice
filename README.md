@@ -80,3 +80,10 @@ The lab covers Docker HEALTHCHECK, healthy and unhealthy states, failure simulat
 
 - [Lab 16 Documentation](docker/lab-16-health-checks-logging.md)
 - [Lab 16 Application and Compose Files](docker/lab-16-health-checks-logging/)
+
+## Docker Lab 17 — Volumes & Persistent Data
+
+This lab covers Docker named volumes, bind mounts, data persistence, volume backup and restore, and Docker Compose volumes.
+
+- [Lab 17 Documentation](docker/lab-17-volumes-persistent-data.md)
+- [Lab 17 Project Files](docker/lab-17-volumes-persistent-data/)

@@ -87,3 +87,9 @@ This lab covers Docker named volumes, bind mounts, data persistence, volume back
 
 - [Lab 17 Documentation](docker/lab-17-volumes-persistent-data.md)
 - [Lab 17 Project Files](docker/lab-17-volumes-persistent-data/)
+
+## Docker Lab 18 — Docker Networking
+
+This lab covers custom bridge networks, container-to-container communication, Docker DNS, HTTP communication, Docker Compose networking, and network isolation.
+
+- [Lab 18 Documentation](docker/lab-18-docker-networking.md)

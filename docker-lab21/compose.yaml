@@ -1,0 +1,24 @@
+services:
+  web1:
+    build: .
+    container_name: lab21-web1
+    environment:
+      SERVICE_NAME: web1
+    ports:
+      - "8091:5000"
+    networks:
+      - lab21-network
+
+  web2:
+    build: .
+    container_name: lab21-web2
+    environment:
+      SERVICE_NAME: web2
+    ports:
+      - "8092:5000"
+    networks:
+      - lab21-network
+
+networks:
+  lab21-network:
+    driver: bridge

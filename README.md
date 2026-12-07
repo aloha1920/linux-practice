@@ -100,3 +100,10 @@ This lab covers creating custom Docker images using Dockerfiles, building images
 
 - [Lab 19 Documentation](docker/lab-19-dockerfile-build-images.md)
 - [Dockerfile and HTML files](docker/lab-19-dockerfile-build-images/)
+
+## Docker Lab 20 — Docker Compose Advanced
+
+This lab covers a multi-container Flask and Redis application using Docker Compose, including environment variables, health checks, service dependencies, and persistent volumes.
+
+- [Lab 20 Documentation](docker/lab-20-docker-compose-advanced.md)
+- [Lab 20 Project Files](docker/lab-20-docker-compose-advanced/)
